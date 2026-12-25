@@ -26,7 +26,7 @@ while pageNumber <= numberOfPages:
 
   
 # Get list of sent campaigns filtered by tags and date
-print("List of sent campaigns at 2021 with ABTest tag:")
+print("List of sent campaigns in 2021 with ABTest tag:")
 pageNumber = 1
 pagedCampaigns = client.campaigns(page = 1, sent_from_date="2021-01-01", sent_to_date="2022-01-01", tags="ABTest")
 numberOfPages = pagedCampaigns.NumberOfPages
