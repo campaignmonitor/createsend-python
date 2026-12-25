@@ -21,14 +21,14 @@ for property, value in vars(subscriberDetail).items():
   print(property, ":", value)
   
 # Adding a subscriber
-  #This implemntation defaults the value of 'restart_subscription_based_autoresponders' to false
+  #This implementation defaults the value of 'restart_subscription_based_autoresponders' to false
 subscriber.add(listId, emailAddress, subscriberName, subscriberCustomFields, subscriberResubscribed, subscriberConsentToTrack)
 
 # Adding a subscriber with a mobile number
-  #This implemntation defaults the value of 'restart_subscription_based_autoresponders' to false
+  #This implementation defaults the value of 'restart_subscription_based_autoresponders' to false
   #This also sets the default value of 'consent_to_track_sms' to 'unchanged', meaning new users will not receive SMS communications by default."
 subscriber.add(listId, emailAddress, subscriberName, subscriberCustomFields, subscriberConsentToTrack, mobile_Number=subscriberMobileNumber)
 
 #Alternative to set SMS tracking permissions 
-  # This implemntation defaults the value of 'restart_subscription_based_autoresponders' to false
+  # This implementation defaults the value of 'restart_subscription_based_autoresponders' to false
 subscriber.add(listId, emailAddress, subscriberName, subscriberCustomFields, subscriberConsentToTrack, mobile_Number=subscriberMobileNumber, consent_to_track_sms=subscriberConsentToSendSms)

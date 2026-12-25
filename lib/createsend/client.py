@@ -89,7 +89,7 @@ class Client(CreateSendBase):
         response = self._post(self.uri_for("suppress"), json.dumps(body))
 
     def unsuppress(self, email):
-        """Unsuppresses an email address by removing it from the the client's
+        """Unsuppresses an email address by removing it from the client's
         suppression list"""
         params = {"email": email}
         response = self._put(self.uri_for("unsuppress"),

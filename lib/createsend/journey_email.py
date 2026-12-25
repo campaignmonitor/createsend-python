@@ -30,7 +30,7 @@ class JourneyEmail(CreateSendBase):
         return self.get_journey_email_response(date, page, page_size, order_direction, "unsubscribes")
 
     def get_journey_email_response(self, date, page, page_size, order_direction, uri):
-        """Retrieves information for the journey email - based on theuri"""
+        """Retrieves information for the journey email - based on the uri"""
         params = {}
         if date is not None:
             params["date"] = date
